@@ -7,7 +7,6 @@ All 36 files have been compiled and executed to confirm they produce correct out
 ## Folder structure
 
 ```
-src/
 ├── basics/            # Ternary operator, if-else, switch-case
 │   ├── TernaryOperatorDemo.java
 │   ├── Greatest.java
