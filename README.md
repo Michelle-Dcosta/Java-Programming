@@ -63,7 +63,6 @@ Any file with a `main` method can be run directly. Files inside `oop/encapsulati
 Compile everything at once:
 
 ```bash
-cd src
 javac -d ../out $(find . -name "*.java")
 ```
 
